@@ -130,6 +130,22 @@ body {
     background-color: #333;
 }
 
+.download-button.tertiary {
+    background-color: transparent;
+    border: 1px solid #9493da;
+    color: #333;
+}
+
+.download-button.tertiary:hover {
+    background-color: #af9494;
+    color:#fafafa
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.download-button.tertiary:active {
+    background-color: #333;
+}
+
 .page-label {
     position: fixed;
     top: 16px;
