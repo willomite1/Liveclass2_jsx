@@ -1,18 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- DOCUMENT: Base metadata + page title -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pricing Plans — HTML version</title>
+
+    <!-- FONT: Inter family used across cards -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- STYLESHEET: All visual design tokens and layout rules -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <!-- LABEL: Small top badge indicating this is the static HTML build -->
     <p class="page-label"><strong>HTML version</strong> — static markup</p>
+
+    <!-- LAYOUT: Side-by-side pricing cards wrapper -->
     <div class="cards-container">
+        <!-- CARD 1: Hobby plan -->
         <div class="card">
+            <!-- CONTENT GROUP: Title, price, and feature list -->
             <div class="card-top">
                 <h3 class="card-title">Hobby</h3>
                 <p class="card-price">
@@ -20,6 +30,7 @@
                 </p>
                 <div class="card-content">
                     <p class="includes-text">Includes:</p>
+                    <!-- FEATURES: Bullet points with custom checkmarks -->
                     <ul class="features-list">
                         <li>
                             <span class="checkmark">✓</span>
@@ -36,9 +47,13 @@
                     </ul>
                 </div>
             </div>
+            <!-- ACTION: Secondary CTA style -->
             <button class="download-button secondary">Download</button>
         </div>
+
+        <!-- CARD 2: Pro plan -->
         <div class="card">
+            <!-- CONTENT GROUP: Title, price, and feature list -->
             <div class="card-top">
                 <h3 class="card-title">Pro</h3>
                 <p class="card-price">
@@ -47,6 +62,7 @@
                 </p>
                 <div class="card-content">
                     <p class="includes-text">Everything in Hobby, plus:</p>
+                    <!-- FEATURES: Additional capabilities for Pro tier -->
                     <ul class="features-list">
                         <li>
                             <span class="checkmark">✓</span>
@@ -67,9 +83,13 @@
                     </ul>
                 </div>
             </div>
+            <!-- ACTION: Primary CTA style -->
             <button class="download-button primary">Get Pro</button>
         </div>
+
+        <!-- CARD 3: Enterprise plan -->
         <div class="card">
+            <!-- CONTENT GROUP: Title, price, and feature list -->
             <div class="card-top">
                 <h3 class="card-title">Enterprise</h3>
                 <p class="card-price">
@@ -78,6 +98,7 @@
                 </p>
                 <div class="card-content">
                     <p class="includes-text">Everything in Pro, plus:</p>
+                    <!-- FEATURES: Advanced capabilities for larger teams -->
                     <ul class="features-list">
                         <li>
                             <span class="checkmark">✓</span>
@@ -98,6 +119,7 @@
                     </ul>
                 </div>
             </div>
+            <!-- ACTION: Primary CTA style -->
             <button class="download-button primary">Contact Sales</button>
         </div>
     </div>

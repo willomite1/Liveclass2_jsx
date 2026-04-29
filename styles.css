@@ -1,9 +1,11 @@
+/* RESET: Create a predictable baseline across browsers */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* PAGE LAYOUT: Center pricing cards in viewport */
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     background-color: #f7f7f4;
@@ -14,6 +16,7 @@ body {
     padding: 20px;
 }
 
+/* CARDS ROW: Keeps the two plans side-by-side */
 .cards-container {
     display: flex;
     flex-direction: row;
@@ -23,6 +26,7 @@ body {
     align-items: flex-start;
 }
 
+/* CARD SHELL: Shared container shape, size, and spacing */
 .card {
     display: flex;
     flex-direction: column;
@@ -34,11 +38,13 @@ body {
     flex-shrink: 0;
 }
 
+/* CARD HEADER GROUP: Stacks title, price, and intro text */
 .card-top {
     display: flex;
     flex-direction: column;
 }
 
+/* TYPE: Plan name */
 .card-title {
     font-size: 22px;
     line-height: 28px;
@@ -47,6 +53,7 @@ body {
     margin-bottom: 8px;
 }
 
+/* TYPE: Price row (amount + optional period) */
 .card-price {
     font-size: 20px;
     color: rgba(38, 37, 30, 0.5);
@@ -54,32 +61,38 @@ body {
     align-items: baseline;
 }
 
+/* TYPE: Main numeric/word price (e.g., Free, $20) */
 .card-price-amount {
     font-size: 22px;
     font-weight: 400;
     color: rgba(38, 37, 30, 0.5);
 }
 
+/* TYPE: Small price suffix (e.g., /mo.) */
 .card-price-period {
     font-size: 14px;
     color: rgba(38, 37, 30, 0.5);
 }
 
+/* SPACING: Separates features block from CTA button */
 .card-content {
     margin-bottom: 32px;
 }
 
+/* TYPE: "Includes" helper text */
 .includes-text {
     font-size: 16px;
     color: rgba(38, 37, 30, 0.5);
     margin: 16px 0px;
 }
 
+/* LIST: Remove native bullets for custom icon styling */
 .features-list {
     list-style: none;
     padding: 0;
 }
 
+/* LIST ITEM: Align checkmark icon with text */
 .features-list li {
     display: flex;
     align-items: center;
@@ -88,6 +101,7 @@ body {
     color: #26251e;
 }
 
+/* ICON: Checkmark appearance and spacing */
 .checkmark {
     color: #26251e;
     font-size: 14px;
@@ -95,6 +109,7 @@ body {
     font-weight: 400;
 }
 
+/* BUTTON BASE: Shared style for all CTAs */
 .download-button {
     margin-top: auto;
     width: fit-content;
@@ -109,43 +124,33 @@ body {
     transition: background-color 0.2s ease;
 }
 
+/* BUTTON STATE: Hover for secondary button */
 .download-button:hover {
     background-color: #D8D6CE;
 }
 
+/* BUTTON STATE: Pressed for secondary button */
 .download-button:active {
     background-color: #D8D6CE;
 }
 
+/* BUTTON VARIANT: Primary CTA (dark style) */
 .download-button.primary {
     background-color: #111;
     color: #fff;
 }
 
+/* BUTTON STATE: Hover for primary button */
 .download-button.primary:hover {
     background-color: #333;
 }
 
+/* BUTTON STATE: Pressed for primary button */
 .download-button.primary:active {
     background-color: #333;
 }
 
-.download-button.tertiary {
-    background-color: transparent;
-    border: 1px solid #9493da;
-    color: #333;
-}
-
-.download-button.tertiary:hover {
-    background-color: #af9494;
-    color:#fafafa
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.download-button.tertiary:active {
-    background-color: #333;
-}
-
+/* BADGE: Fixed top label identifying current version */
 .page-label {
     position: fixed;
     top: 16px;
@@ -159,6 +164,7 @@ body {
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
+/* BADGE EMPHASIS: Slightly darker text for strong label */
 .page-label strong {
     color: #333;
 }
